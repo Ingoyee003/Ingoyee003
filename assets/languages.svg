@@ -36,25 +36,25 @@ text{font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, 'Courier New', m
   <text x="22" y="70" font-size="11" fill="#c0caf5">Python</text>
   <rect x="128" y="62" width="280" height="8" rx="4" fill="#24263a"/>
   <rect class="hbar" x="128" y="62" width="280" height="8" rx="4" fill="#70a5fd" filter="url(#glowS)" style="animation-delay:0.00s"/>
-  <text x="473" y="70" text-anchor="end" font-size="11" fill="#70a5fd">70.9%</text>
+  <text x="473" y="70" text-anchor="end" font-size="11" fill="#70a5fd">53.5%</text>
   <text x="22" y="91" font-size="11" fill="#c0caf5">JavaScript</text>
   <rect x="128" y="83" width="280" height="8" rx="4" fill="#24263a"/>
-  <rect class="hbar" x="128" y="83" width="41" height="8" rx="4" fill="#bf91f3" filter="url(#glowS)" style="animation-delay:0.12s"/>
-  <text x="473" y="91" text-anchor="end" font-size="11" fill="#bf91f3">10.3%</text>
+  <rect class="hbar" x="128" y="83" width="168" height="8" rx="4" fill="#bf91f3" filter="url(#glowS)" style="animation-delay:0.12s"/>
+  <text x="473" y="91" text-anchor="end" font-size="11" fill="#bf91f3">32.1%</text>
   <text x="22" y="112" font-size="11" fill="#c0caf5">C#</text>
   <rect x="128" y="104" width="280" height="8" rx="4" fill="#24263a"/>
   <rect class="hbar" x="128" y="104" width="20" height="8" rx="4" fill="#38bdae" filter="url(#glowS)" style="animation-delay:0.24s"/>
-  <text x="473" y="112" text-anchor="end" font-size="11" fill="#38bdae">5.0%</text>
+  <text x="473" y="112" text-anchor="end" font-size="11" fill="#38bdae">3.8%</text>
   <text x="22" y="133" font-size="11" fill="#c0caf5">HTML</text>
   <rect x="128" y="125" width="280" height="8" rx="4" fill="#24263a"/>
-  <rect class="hbar" x="128" y="125" width="16" height="8" rx="4" fill="#fb7185" filter="url(#glowS)" style="animation-delay:0.36s"/>
-  <text x="473" y="133" text-anchor="end" font-size="11" fill="#fb7185">4.1%</text>
+  <rect class="hbar" x="128" y="125" width="18" height="8" rx="4" fill="#fb7185" filter="url(#glowS)" style="animation-delay:0.36s"/>
+  <text x="473" y="133" text-anchor="end" font-size="11" fill="#fb7185">3.4%</text>
   <text x="22" y="154" font-size="11" fill="#c0caf5">TypeScript</text>
   <rect x="128" y="146" width="280" height="8" rx="4" fill="#24263a"/>
   <rect class="hbar" x="128" y="146" width="12" height="8" rx="4" fill="#fbbf24" filter="url(#glowS)" style="animation-delay:0.48s"/>
-  <text x="473" y="154" text-anchor="end" font-size="11" fill="#fbbf24">3.0%</text>
+  <text x="473" y="154" text-anchor="end" font-size="11" fill="#fbbf24">2.3%</text>
   <text x="22" y="175" font-size="11" fill="#c0caf5">ShaderLab</text>
   <rect x="128" y="167" width="280" height="8" rx="4" fill="#24263a"/>
   <rect class="hbar" x="128" y="167" width="8" height="8" rx="4" fill="#22d3ee" filter="url(#glowS)" style="animation-delay:0.60s"/>
-  <text x="473" y="175" text-anchor="end" font-size="11" fill="#22d3ee">1.9%</text>
+  <text x="473" y="175" text-anchor="end" font-size="11" fill="#22d3ee">1.5%</text>
 </svg>
